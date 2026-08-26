@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday My Love! ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Musik Latar -->
+  <audio id="bg-music" loop>
+    <source src="lagu-favorit.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- Layar Pembuka / Amplop -->
+  <div id="welcome-screen">
+    <div class="card-opening">
+      <h1>🎁 Ada Hadiah Spesial Buat Kamu!</h1>
+      <p>Klik tombol di bawah untuk membuka suratnya.</p>
+      <button id="open-btn">Buka Hadiah ✨</button>
+    </div>
+  </div>
+
+  <!-- Konten Utama (Tersembunyi Awalnya) -->
+  <div id="main-content" class="hidden">
+    <header>
+      <h1 class="glow-text">Selamat Ulang Tahun, Sayang! 🎉</h1>
+      <p class="subtitle">Semoga harimu seindah senyumanmu.</p>
+    </header>
+
+    <!-- Galeri Foto -->
+    <section class="gallery-container">
+      <h2>Momen Indah Kita 📸</h2>
+      <div class="gallery-grid">
+        <div class="photo-card">
+          <img src="foto1.jpg" alt="Kenangan 1">
+          <p>Pertama kali jalan bareng</p>
+        </div>
+        <div class="photo-card">
+          <img src="foto2.jpg" alt="Kenangan 2">
+          <p>Momen terfavorit!</p>
+        </div>
+        <div class="photo-card">
+          <img src="foto3.jpg" alt="Kenangan 3">
+          <p>Selalu bikin tersenyum</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Surat Ucapan -->
+    <section class="letter-section">
+      <div class="letter-card">
+        <h2>Surat Untukmu 💌</h2>
+        <p>
+          Selamat ulang tahun ya! Terima kasih sudah hadir dan mewarnai hari-hariku. 
+          Semoga di usia yang baru ini, semua impian dan cita-citamu bisa tercapai satu per satu. 
+          Aku akan selalu ada di sini untuk mendukungmu. Tetap jadi dirimu yang luar biasa ya! ❤️
+        </p>
+      </div>
+    </section>
+
+    <!-- Fitur Interactive Wish -->
+    <section class="wish-section">
+      <button id="wish-btn">Tiup Lilin / Make a Wish 🎂</button>
+      <p id="wish-message" class="hidden">✨ Semoga semua keinginanmu dikabulkan! I love you! ✨</p>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,161 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 99%, #fecfef 100%);
+  min-height: 100vh;
+  color: #4a4a4a;
+  text-align: center;
+}
+
+/* Screen Pembuka */
+#welcome-screen {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  padding: 20px;
+}
+
+.card-opening {
+  background: white;
+  padding: 40px 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  max-width: 400px;
+}
+
+.card-opening h1 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  color: #ff5e7e;
+}
+
+button {
+  margin-top: 20px;
+  padding: 12px 25px;
+  background-color: #ff5e7e;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+button:hover {
+  background-color: #e04867;
+  transform: scale(1.05);
+}
+
+/* Utility Class */
+.hidden {
+  display: none !important;
+}
+
+/* Konten Utama */
+#main-content {
+  padding: 40px 20px;
+  max-width: 800px;
+  margin: 0 auto;
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+header {
+  margin-bottom: 40px;
+}
+
+.glow-text {
+  color: #d63384;
+  font-size: 2.2rem;
+  margin-bottom: 8px;
+}
+
+/* Galeri Foto */
+.gallery-container {
+  margin-bottom: 40px;
+}
+
+.gallery-container h2 {
+  margin-bottom: 20px;
+  color: #6c5ce7;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.photo-card {
+  background: white;
+  padding: 12px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  transition: transform 0.3s;
+}
+
+.photo-card:hover {
+  transform: translateY(-5px);
+}
+
+.photo-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.photo-card p {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #666;
+}
+
+/* Surat */
+.letter-section {
+  margin-bottom: 40px;
+}
+
+.letter-card {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 30px;
+  border-radius: 20px;
+  border: 2px dashed #ff5e7e;
+  line-height: 1.6;
+}
+
+.letter-card h2 {
+  color: #ff5e7e;
+  margin-bottom: 15px;
+}
+
+/* Wish Section */
+.wish-section {
+  margin-top: 30px;
+}
+
+#wish-message {
+  margin-top: 20px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #d63384;
+  animation: popIn 0.5s ease-out;
+}
+
+/* Animasi */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes popIn {
+  from { transform: scale(0.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
